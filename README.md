@@ -1,4 +1,4 @@
-# Hi, I'm Jafet Diaz
+# Hi, I'm Jafet
 
 **Data Engineer** building pipelines that turn raw data into reliable, queryable assets — from ingestion through transformation to analytics-ready output.
 
@@ -35,4 +35,3 @@ Multi-source ETL integrating CSVs, JSON, and REST APIs for supply chain analytic
 ## Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jafet-diaz/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:jafet.dz.jd@gmail.com)
